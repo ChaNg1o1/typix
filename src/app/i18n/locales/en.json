@@ -258,6 +258,9 @@
 				}
 			},
 			"models": {
+				"gpt-image-2": {
+					"description": "GPT Image 2 is OpenAI's next-generation agentic image model with reasoning, sharper text and iconography rendering up to 2K resolution."
+				},
 				"gpt-image-1": {
 					"description": "Gpt-image-1 is a multimodal model that can create images from text or image inputs, with various styles, guidelines, and applications."
 				}
@@ -283,6 +286,9 @@
 				}
 			},
 			"models": {
+				"gpt-image-2": {
+					"description": "GPT Image 2 served via the GPTBest OpenAI-compatible endpoint, with improved reasoning, finer text rendering, and high-fidelity image edits."
+				},
 				"gpt-image-1": {
 					"description": "GPT Image 1 served via the GPTBest OpenAI-compatible endpoint, supporting both text-to-image generation and image editing."
 				}

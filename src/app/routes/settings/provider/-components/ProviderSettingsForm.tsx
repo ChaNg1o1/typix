@@ -359,17 +359,17 @@ export function ProviderSettingsForm({ provider, onSave, className }: ProviderSe
 			<form className={className}>
 				{/* Header */}
 				<div className="mb-6">
-					<div className="flex items-center justify-between">
-						<div className="flex-1">
-							<h1 className="font-bold text-2xl">{provider.name}</h1>
-							<p className="mt-1 text-muted-foreground">
+					<div className="flex items-start justify-between gap-3">
+						<div className="min-w-0 flex-1">
+							<h1 className="break-words font-bold text-xl sm:text-2xl">{provider.name}</h1>
+							<p className="mt-1 text-muted-foreground text-sm sm:text-base">
 								{i18n.exists(`providers.${provider.id}.description`)
 									? t(`providers.${provider.id}.description`)
 									: provider.name}
 							</p>
 						</div>
-						<div className="flex items-center gap-2">
-							<Switch checked={localEnabled} onCheckedChange={handleToggleEnabled} className="scale-125" />
+						<div className="flex flex-shrink-0 items-center gap-2 pt-1">
+							<Switch checked={localEnabled} onCheckedChange={handleToggleEnabled} className="scale-110 sm:scale-125" />
 						</div>
 					</div>
 				</div>

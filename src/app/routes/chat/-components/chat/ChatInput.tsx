@@ -186,8 +186,8 @@ export function ChatInput({ onSendMessage, disabled, currentProvider, currentMod
 		}))
 		.filter((slide) => slide.src); // Filter out slides without valid src
 	return (
-		<div className="border-border/50 border-t bg-background/80 p-6 backdrop-blur-md">
-			<div className="mx-auto w-full max-w-4xl px-4">
+		<div className="border-border/50 border-t bg-background/80 p-3 backdrop-blur-md sm:p-6">
+			<div className="mx-auto w-full max-w-4xl px-0 sm:px-4">
 				{/* Input Area */}
 				<div className="relative">
 					{/* Hidden file input */}

@@ -258,6 +258,9 @@
 				}
 			},
 			"models": {
+				"gpt-image-2": {
+					"description": "GPT Image 2 是 OpenAI 新一代具备推理能力的图像模型，文本与图标渲染更清晰，支持最高 2K 分辨率输出。"
+				},
 				"gpt-image-1": {
 					"description": "Gpt-image-1是一个多模态模型，可以从文本或图像输入创建图像，具有各种样式、指导和应用。"
 				}
@@ -283,6 +286,9 @@
 				}
 			},
 			"models": {
+				"gpt-image-2": {
+					"description": "通过 GPTBest 的 OpenAI 兼容接口提供的 GPT Image 2，具备更强的推理能力、更精细的文字渲染与高保真图像编辑。"
+				},
 				"gpt-image-1": {
 					"description": "通过 GPTBest 的 OpenAI 兼容接口提供的 GPT Image 1，支持文本生图与图像编辑。"
 				}
