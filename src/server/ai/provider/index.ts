@@ -6,9 +6,10 @@ import { default as cloudflare } from "./cloudflare";
 import { default as fal } from "./fal";
 import { default as flux } from "./flux";
 import { default as google } from "./google";
+import { default as gptBest } from "./gptbest";
 import { default as openAI } from "./openai";
 
-export const AI_PROVIDERS = [cloudflare, google, openAI, flux, fal].map(enhancedProvider);
+export const AI_PROVIDERS = [cloudflare, google, openAI, gptBest, flux, fal].map(enhancedProvider);
 
 export function getDefaultProvider() {
 	return AI_PROVIDERS[0]!;
