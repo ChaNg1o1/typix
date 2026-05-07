@@ -17,7 +17,9 @@ export function SettingsContent({ title, isMobile, children }: SettingsContentPr
 			{/* Scrollable content with consistent padding */}
 			<div className="flex-1 overflow-hidden">
 				<ScrollArea className="h-full">
-					<div className="mx-auto max-w-5xl space-y-6 px-8 py-8 pb-4 lg:pt-12">{children}</div>
+					<div className="mx-auto max-w-5xl space-y-6 px-4 py-6 pb-4 sm:px-6 sm:py-8 md:px-8 lg:pt-12">
+						{children}
+					</div>
 				</ScrollArea>
 			</div>
 		</div>

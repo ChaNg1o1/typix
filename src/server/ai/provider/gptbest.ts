@@ -44,7 +44,7 @@ const gptBestSettingsSchema = [
 		key: "model",
 		type: "string",
 		required: false,
-		defaultValue: "gpt-image-1",
+		defaultValue: "gpt-image-2",
 	},
 ] as const satisfies ApiProviderSettingsItem[];
 
@@ -65,6 +65,14 @@ const GptBest: AiProvider = {
 	enabledByDefault: false,
 	settings: gptBestSettingsSchema,
 	models: [
+		{
+			id: "gpt-image-2",
+			name: "GPT Image 2",
+			ability: "i2i",
+			maxInputImages: 3,
+			enabledByDefault: true,
+			supportedAspectRatios: ["1:1", "16:9", "9:16", "4:3", "3:4"],
+		},
 		{
 			id: "gpt-image-1",
 			name: "GPT Image 1",
