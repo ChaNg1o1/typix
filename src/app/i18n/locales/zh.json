@@ -263,6 +263,31 @@
 				}
 			}
 		},
+		"gptbest": {
+			"description": "由GPTBest提供的OpenAI兼容AI服务",
+			"settings": {
+				"apiKey": {
+					"title": "API密钥",
+					"description": "用于身份验证的GPTBest API密钥",
+					"placeholder": "输入您的GPTBest API密钥"
+				},
+				"baseURL": {
+					"title": "基础URL",
+					"description": "GPTBest API端点的基础URL",
+					"placeholder": "https://api.gptbest.vip/v1"
+				},
+				"model": {
+					"title": "模型",
+					"description": "用于图像生成的AI模型",
+					"placeholder": "用于图像生成的模型"
+				}
+			},
+			"models": {
+				"gpt-image-1": {
+					"description": "通过 GPTBest 的 OpenAI 兼容接口提供的 GPT Image 1，支持文本生图与图像编辑。"
+				}
+			}
+		},
 		"fal": {
 			"description": "为开发人员提供的媒体生成平台",
 			"settings": {

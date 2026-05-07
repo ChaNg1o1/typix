@@ -263,6 +263,31 @@
 				}
 			}
 		},
+		"gptbest": {
+			"description": "OpenAI-compatible AI services powered by GPTBest",
+			"settings": {
+				"apiKey": {
+					"title": "API Key",
+					"description": "Your GPTBest API key for authentication",
+					"placeholder": "Enter your GPTBest API key"
+				},
+				"baseURL": {
+					"title": "Base URL",
+					"description": "The base URL for GPTBest API endpoint",
+					"placeholder": "https://api.gptbest.vip/v1"
+				},
+				"model": {
+					"title": "Model",
+					"description": "The AI model to use for image generation",
+					"placeholder": "The model to use for image generation"
+				}
+			},
+			"models": {
+				"gpt-image-1": {
+					"description": "GPT Image 1 served via the GPTBest OpenAI-compatible endpoint, supporting both text-to-image generation and image editing."
+				}
+			}
+		},
 		"fal": {
 			"description": "Generative media platform for developers",
 			"settings": {
